@@ -1,0 +1,75 @@
+.header,.footer
+{
+    background-color: black;
+    color: white;
+    text-align: center
+    padding 20px;
+}
+
+.footer
+{
+    padding: 20px;
+
+}
+
+.container
+{
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start;
+
+}
+
+.sidebar,.sidebar2
+{
+    background-color: lightblue;
+    padding: 50px;
+    flex-basis: 200px;
+    flex-shrink: 0;
+
+}
+
+.sidebar2
+{
+    background-color: lightgray;
+}
+
+.middlebody
+{
+    background-color: wheat;
+    padding: 50px;
+    flex: 1;
+}
+
+@media (max-width: 768px)
+{
+    .container
+    {
+        flex-direction: column;
+    }
+    .middlebody,.sidebar,.sidebar2
+    {
+        width: 100%;
+    }
+}
+.column
+{
+    background-color: blue;
+    text-align: center;
+    padding: 10px;
+}
+
+@media screen and (max-width: 400px) 
+{   
+}
+    .middlebody
+    {
+        display: block;
+    }
+    .sidebar,.sidebar2
+    {
+        display: block;
+        width: 100vw;
+        height: 10vh;
+    }
